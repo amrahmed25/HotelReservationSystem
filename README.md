@@ -2,8 +2,8 @@
 <div>
   <h3>Team Members:</h3>
   <ul>
-    <li><b>Mohamed Emad</b>: Hotel app,FileUtils</li>
-    <li><b>Seif Saadawy</b>: Login,AssignRoomDialog</li>
+    <li><b>Mohamed Emad</b>: Hotel app , FileUtils</li>
+    <li><b>Seif Saadawy</b>: Login , AssignRoomDialog</li>
     <li><b>Amr Ahmed</b>: Costumers</li>
     <li><b>Ziad Sherif</b>: Employees</li>
     <li><b>Khalid Ashraf</b>: users</li>
